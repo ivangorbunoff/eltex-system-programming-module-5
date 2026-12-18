@@ -62,7 +62,7 @@ sudo dmesg | grep -F 'Goodbye, World!' | tail -n 1
 
 Выгрузка модуля
 
-![Выгрузка модуля](screenshots/2026-12-19_01-14.jpg)
+![Выгрузка модуля](screenshots/2026-12-19_01-56.jpg)
 
 ## Очистка
 
